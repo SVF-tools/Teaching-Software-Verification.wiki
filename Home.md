@@ -3,7 +3,7 @@
 |-|------|------------------------------------------|--------|
 |0|Configure Programming Environment using VSCode and Docker|[Configure IDE](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions)| |
 |1|[Introduction to Software Verification]()|  | |
-|2|[C++ Programming Practice and Vulnerability assessment]()| |[Assignment-1]()| |
+|2|[C++ Programming and Vulnerability Assessment]()| |[Assignment-1]()| |
 |3|[LLVM Compiler and Intermediate Representation]()| | |
 |4|[SVF IR and Control-Flow Reachability]()| [SVF IR]()| [Assignment-2]()|
 |5| [Automated Theorem Proving]() | [SVF APIs]()||
