@@ -6,7 +6,7 @@
 |2|[C++ Programming and Vulnerability Assessment]()| |[Assignment-1]()| |
 |3|[LLVM Compiler and Intermediate Representation]()| | |
 |4|[SVF IR and Control-Flow Reachability]()| [SVF IR]()| [Assignment-2]()|
-|5| [Automated Theorem Proving]() | [SVF APIs]()||
+|5| [Predicate Logic and Automated Theorem Proving]() | [SVF APIs]()||
 |6| [Software Verification Using Z3 Theorem Prover]()||[Assignment-3]()|
 |7| [Assertion-based Verification Using Z3]()| [SVF APIs]() || ||
 |8| [Verification Using Static Symbolic Execution]() | [SVF APIs]() |[Assignment-4]()|
