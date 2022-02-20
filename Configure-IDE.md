@@ -24,13 +24,13 @@
 ### 1.2 Pull the pre-built image in Docker hub
 #### Step1: Enter the command in cmd or terminal:  
 
-`docker pull svftools/teaching-software-analysis:latest`
+`docker pull svftools/teaching-software-verification:latest`
 
 #### Step2: Create and run a container of the image: 
 
-- Mac & Linux: `docker run -itd svftools/teaching-software-analysis:latest /bin/bash`
+- Mac & Linux: `docker run -itd svftools/teaching-software-verification:latest /bin/bash`
 
-- Windows: `docker run -itd svftools/teaching-software-analysis:latest `
+- Windows: `docker run -itd svftools/teaching-software-verification:latest `
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/pullDockerImage.png|width=400px]]
 
@@ -44,7 +44,7 @@ Right click the container item and select 'Attach to Visual Studio Code'
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/openContainer.jpg|width=400px]]
 
-#### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/Teaching-Software-Analysis`
+#### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/teaching-software-verification`
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/workingDirectory.png|width=400px]]
 
 -----
