@@ -1,7 +1,7 @@
 ## Contents
 |#|Slides|Exercise/Reading|Assignment|
 |-|------|------------------------------------------|--------|
-|0|Configure Programming Environment using VSCode and Docker|[Configure IDE](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Configure-IDE)| |
+|0|Configure Programming Environment using VSCode and Docker|[Configure IDE](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions)| |
 |1|[Introduction to Software Verification]()|  | |
 |2|[C++ Programming and Vulnerability Assessment]()| |[Assignment-1]()| |
 |3|[LLVM Compiler and Intermediate Representation]()| | |
