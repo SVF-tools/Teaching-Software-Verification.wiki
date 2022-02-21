@@ -73,7 +73,52 @@ $ cd ..
 rm -r llvm.tar.xz
 ```
 
-## 4 - Build SVF
+## 4 - Build Z3
+
+Retrieve and extract the Z3 sources.
+```
+curl -L https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.8.14.tar.gz > z3.tar.gz
+tar -xvf z3.tar.gz
+```
+
+Create a directory to build Z3 in.
+```
+mkdir z3-build
+cd z3-build
+```
+
+Configure.
+```
+cmake -DZ3_BUILD_LIBZ3_SHARED=false ../z3-z3-4.8.14
+```
+
+Build. Choose the argument to `-j` as before.
+```
+make -j8
+```
+
+Install.
+```
+mkdir install
+make install DESTDIR=install
+```
+
+Export our Z3 directory like we did for LLVM.
+```
+export Z3_DIR="$(pwd)/install/usr/local"
+```
+
+Move up a level.
+```
+cd ..
+```
+
+(Optional.) Delete the archived sources to save disk space.
+```
+rm z3.tar.gz
+```
+
+## 5 - Build SVF
 
 Grab the SVF sources.
 ```
@@ -96,7 +141,8 @@ Finally, move up a level.
 $ cd ..
 ```
 
-## 5 - Build Teaching-Software-Verification
+
+## 6 - Build Teaching-Software-Verification
 
 Grab the Teaching-Software-Verification sources.
 ```
@@ -116,7 +162,7 @@ $ make
 
 Congratulations! All built.
 
-## 6 - Running and debugging your assignments
+## 7 - Running and debugging your assignments
 
 If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the code graph program. To run the hello world program for example, you can
 ```
@@ -135,7 +181,7 @@ Some resources on LLDB:
 * [A simpler tutorial](https://aaronbloomfield.github.io/pdr/tutorials/02-lldb/index.html)
 * [LLDB for GDB users (useful reference even for those new to either)](https://lldb.llvm.org/use/map.html)
 
-## 7 - Build and debug in VSCode on Apple M1 (optional)
+## 8 - Build and debug in VSCode on Apple M1 (optional)
 
 Install the **CodeLLDB** extension in VSCode. It looks like:
 
