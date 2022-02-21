@@ -1,4 +1,4 @@
-These are instructions for building LLVM, SVF, and the assignments (Teaching-Software-Analysis) from scratch. This is useful if you like to work with your own editor or terminal or have trouble with Docker, the image, or VSCode (M1 Macs currently do).
+These are instructions for building LLVM, SVF, and the assignments (Teaching-Software-Verification) from scratch. This is useful if you like to work with your own editor or terminal or have trouble with Docker, the image, or VSCode (M1 Macs currently do).
 
 ## 0 - Pre-requisites
 
@@ -58,7 +58,7 @@ Build. 8 can be replaced with the number of available CPU cores on your machine.
 $ make -j8
 ```
 
-Save the full path to our LLVM build in a variable (which will be used to build SVF and Teaching-Software-Analysis later).
+Save the full path to our LLVM build in a variable (which will be used to build SVF and Teaching-Software-Verification later).
 ```
 $ export LLVM_DIR=$(pwd)
 ```
@@ -131,7 +131,7 @@ Build. This should take a few minutes.
 $ ./build.sh
 ```
 
-Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Analysis next).
+Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Verification next).
 ```
 $ export SVF_DIR=$(pwd)
 ```
@@ -187,7 +187,7 @@ Install the **CodeLLDB** extension in VSCode. It looks like:
 
 [[https://i.imgur.com/RqAq0wx.png|width=500px]]
 
-Still in the same `Teaching-Software-Analysis` directory we created in Section 5, replace the contents of:
+Still in the same `Teaching-Software-Verification` directory we created in Section 5, replace the contents of:
 * `.vscode/launch.json` with:
 ```
 {
@@ -261,7 +261,7 @@ Still in the same `Teaching-Software-Analysis` directory we created in Section 5
 }
 ```
 
-Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
+Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
 
 **Note**: if an assertion is triggered, as is usually the case with failed test cases, the debugger will take you to some scary assembly (actually where the code stopped execution in some system library). Don't fret, you can still move around the call stack to someplace more familiar.
 
