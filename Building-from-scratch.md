@@ -42,80 +42,78 @@ $ curl -L https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/
 $ tar -xvf llvm.tar.xz
 ```
 
-Create a directory to build LLVM in.
+Create directories to install and build LLVM in.
 ```
+$ mkdir llvm-13
 $ mkdir llvm-13-build
 $ cd llvm-13-build
 ```
 
 Configure.
 ```
-$ cmake ../llvm-13.0.0.src/
+$ cmake -DCMAKE_INSTALL_PREFIX="$(pwd)/../llvm-13" ../llvm-13.0.0.src/
 ```
 
-Build. 8 can be replaced with the number of available CPU cores on your machine. On an 8GB M1 MacBook Air, this should take about 20 minutes.
+Build and install. 8 can be replaced with the number of available CPU cores on your machine. On an 8GB M1 MacBook Air, this should take about 20 minutes.
 ```
 $ make -j8
+$ make install
 ```
 
-Save the full path to our LLVM build in a variable (which will be used to build SVF and Teaching-Software-Verification later).
-```
-$ export LLVM_DIR=$(pwd)
-```
-
-Finally, move up a level.
+Move up a level.
 ```
 $ cd ..
 ```
 
-(Optional.) Delete the sources to save disk space. We've built what we need from them.
+Save the full path to our LLVM build in a variable (which will be used to build SVF and Teaching-Software-Verification later).
 ```
-rm -r llvm.tar.xz
+$ export LLVM_DIR="$(pwd)/llvm-13"
+```
+
+(Optional.) Delete the sources and the build (we're keeping the install) to save disk space. We've built what we need from them.
+```
+rm -r llvm.tar.xz llvm-13.0.0.src llvm-13-build
 ```
 
 ## 4 - Build Z3
 
 Retrieve and extract the Z3 sources.
 ```
-curl -L https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.8.14.tar.gz > z3.tar.gz
-tar -xvf z3.tar.gz
+$ curl -L https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.8.14.tar.gz > z3.tar.gz
+$ tar -xvf z3.tar.gz
 ```
 
-Create a directory to build Z3 in.
+Create directories to install and build Z3 in.
 ```
-mkdir z3-build
-cd z3-build
+$ mkdir z3
+$ mkdir z3-build
+$ cd z3-build
 ```
 
 Configure.
 ```
-cmake -DZ3_BUILD_LIBZ3_SHARED=false ../z3-z3-4.8.14
+$ cmake -DCMAKE_INSTALL_PREFIX="$(pwd)/../z3" -DZ3_BUILD_LIBZ3_SHARED=false ../z3-z3-4.8.14
 ```
 
-Build. Choose the argument to `-j` as before.
+Build and install. Choose the argument to `-j` as before.
 ```
-make -j8
-```
-
-Install.
-```
-mkdir install
-make install DESTDIR=install
-```
-
-Export our Z3 directory like we did for LLVM.
-```
-export Z3_DIR="$(pwd)/install/usr/local"
+$ make -j8
+$ make install
 ```
 
 Move up a level.
 ```
-cd ..
+$ cd ..
 ```
 
-(Optional.) Delete the archived sources to save disk space.
+Export our Z3 directory like we did for LLVM.
 ```
-rm z3.tar.gz
+$ export Z3_DIR="$(pwd)/z3"
+```
+
+(Optional.) Delete the sources and build to save disk space.
+```
+$ rm -r z3.tar.gz z3-build z3-z3-4.8.14
 ```
 
 ## 5 - Build SVF
@@ -164,12 +162,12 @@ Congratulations! All built.
 
 ## 7 - Running and debugging your assignments
 
-If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the code graph program. To run the hello world program for example, you can
+If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the svfir program. To run the hello world program for example, you can
 ```
 $ ./bin/hello
 ```
 
-With your favourite text editor, you can modify the sources in directories like `Assignment-1` or `HelloWorld`, run `make` again, and then rerun your programs.
+With your favourite text editor, you can modify the sources in directories like `Assignment-1` or `HelloWorld`, run `make` again from the `Teaching-Software-Verification` directory, and then rerun your programs.
 
 To debug assignments, simply run your assignment with a debugger (like LLDB or GDB), for example:
 ```
@@ -260,6 +258,10 @@ Still in the same `Teaching-Software-Verification` directory we created in Secti
     "version": 4
 }
 ```
+* `.vscode/settings.json` with:
+```
+```
+(i.e., make it empty.)
 
 Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
 
