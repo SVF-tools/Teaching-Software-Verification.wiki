@@ -7,12 +7,29 @@ $tree Assignment-1
 ├── CMakeLists.txt
 ```
 
-## 1. Get the latest code template
-#### * Before coding, please type `cd $HOME/Teaching-Software-Verification` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
+## 1. Get the latest studying ENV
+#### * Please download the latest image with entering the command in cmd or terminal:  
 
-Make sure to [switch your program to `assign-1`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+`docker pull svftools/teaching-software-verification:latest`
 
-[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/Update.png|width=600px]]
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/dockerPull.png|width=400px]]
+
+#### * Then run the latest image with entering the command in cmd or terminal:  
+
+- Mac & Linux: `docker run -itd svftools/teaching-software-verification:latest /bin/bash`
+
+- Windows: `docker run -itd svftools/teaching-software-verification:latest `
+
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/buildContainer.png|width=400px]]
+
+#### * Make sure you are opening the newly executed container with the same series number. (You can hover the mouse on the container)
+
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/containerMatch.png|width=400px]]
+
+#### * Finally attach to it again and you will be in the latest ENV
+
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/WorkingDir.png|width=400px]]
+
 ## 2. Assignment 1 coding task
 
 - Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-1/Assignment-1.cpp). 
