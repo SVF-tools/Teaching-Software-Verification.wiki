@@ -4,7 +4,7 @@
      - If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Windows-docker-installation)
 - [Install VSCode](https://code.visualstudio.com/download)
      - For further using and learning VSCode - [Learn to code with VSCode](https://code.visualstudio.com/learn)
-- If you are using M1-chip machine and need debug/step-in your machine, please refer to [M1-chip](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)#problem-debugging-with-the-m1-chip-does-not-work) then follow this wiki later.
+- If you are using M1-chip machine and need debug/step-in your machine, please refer to [GCP](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)#problem-debugging-with-the-m1-chip-does-not-work) and [M1-build](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Building-from-scratch) then follow this wiki later.
 # 1. Working with VSCode in Docker containers
 
 ### 1.1 Install extensions in VSCode
@@ -26,14 +26,16 @@
 
 `docker pull svftools/teaching-software-verification:latest`
 
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/dockerPull.png|width=400px]]
+
 #### Step2: Create and run a container of the image: 
 
 - Mac & Linux: `docker run -itd svftools/teaching-software-verification:latest /bin/bash`
 
 - Windows: `docker run -itd svftools/teaching-software-verification:latest `
 
-[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/pullDockerImage.png|width=400px]]
 
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/buildContainer.png|width=400px]]
 
 #### For further reading and using Docker: [Build docker image of the Teaching-Software-Verification project using Dockerfile](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
@@ -42,10 +44,10 @@
 
 Right click the container item and select 'Attach to Visual Studio Code'
 
-[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/openContainer.jpg|width=400px]]
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/openContainer.png|width=400px]]
 
 #### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/Teaching-Software-Verification`
-[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/workingDirectory.png|width=400px]]
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/WorkingDir.png|width=400px]]
 
 -----
 ### 1.4 Install/Enable C/C++ extension in container
