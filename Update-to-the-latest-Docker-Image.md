@@ -16,6 +16,6 @@
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/containerMatch.png|width=400px]]
 
-## 4. Finally attach to it again and you will be in the latest ENV
+## 4. Finally attach to it like you originally did before and you will be in the latest ENV
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/WorkingDir.png|width=400px]]
