@@ -1,10 +1,10 @@
-## 1. Please download the latest image with entering the command in cmd or terminal:  
+## 1. Please download the latest image by entering the command in cmd or terminal:  
 
 `docker pull svftools/teaching-software-verification:latest`
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/dockerPull.png|width=400px]]
 
-## 2. Then run the latest image with entering the command in cmd or terminal:  
+## 2. Then run the latest image by entering the command in cmd or terminal:  
 
 - Mac & Linux: `docker run -itd svftools/teaching-software-verification:latest /bin/bash`
 
