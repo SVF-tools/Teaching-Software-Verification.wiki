@@ -8,5 +8,5 @@
 |4|[SVF IR and Control-Flow Reachability]()| [SVF IR]()| [Assignment-2]()|
 |5| [Predicate Logic and Automated Theorem Proving]() | [SVF APIs]()||
 |6| [Software Verification Using Z3 Theorem Prover]()||[Assignment-3]()|
-|7| [Assertion-based Verification Using Z3]()| [SVF APIs]() || ||
+|7| [Assertion-based Verification ]()| [SVF APIs]() || ||
 |8| [Verification Using Static Symbolic Execution]() | [SVF APIs]() |[Assignment-4]()|
