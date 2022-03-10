@@ -41,7 +41,6 @@
 
    ```
     ICFGNode *inode = ...;  // subclass object CallICFGNode : %call = call i32 (...) @source(),
-    SVFUtil::outs() << *inode << "\n"
     SVFUtil::outs() << inode->toString() << "\n"
    ```
     The output is ``IntraICFGNode 21 : %call = call i32 (...) @source()`` using one of the following two:
