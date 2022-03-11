@@ -31,7 +31,7 @@ cd /home/SVF-tools/Teaching-Software-Verification/SVFIR
 sh compile.sh src/example.c
 ```
 
-The two .ll file (i.e., example.ll) will be generated under the `/home/SVF-tools/Teaching-Software-Verification/SVFIR` folder
+The .ll file (i.e., example.ll) will be generated under the `/home/SVF-tools/Teaching-Software-Verification/SVFIR` folder
 
 
 ## 3. Run and Debug your SVFIR 
