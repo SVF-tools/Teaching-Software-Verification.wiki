@@ -20,7 +20,7 @@ SVFIR/
 #### * Use `control + ~` to call out command line
 #### Option 1: Generate LLVM IR of `example.c` via the following command line 
 ```
-cd /home/SVF-tools/Teaching-Software-Verification/CodeGraph
+cd /home/SVF-tools/Teaching-Software-Verification/SVFIR
 clang -S -c -O0 -fno-discard-value-names -emit-llvm src/example.c -o example.ll
 opt -S -mem2reg example.ll -o example.ll
 ```
