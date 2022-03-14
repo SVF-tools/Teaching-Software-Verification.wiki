@@ -22,7 +22,6 @@ SVFIR/
 ```
 cd /home/SVF-tools/Teaching-Software-Verification/SVFIR
 clang -S -c -O0 -fno-discard-value-names -emit-llvm src/example.c -o example.ll
-opt -S -mem2reg example.ll -o example.ll
 ```
 
 #### Option 2:  Generate LLVM IR via `compile.sh`
