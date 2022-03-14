@@ -32,7 +32,7 @@ Make sure to [switch your program to `assign-2`](https://github.com/SVF-tools/Te
 
 
 #### *You will be working on `Assignment-2.cpp` only and there is **NO** need to modify other files under the Assignment-2 folder
-SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/SVF-CPP-API).
+SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/SVF-APIs).
 
 ## 3. Debug and visualize ICFG
 Visualize ICFG by following [here](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/SVFIR#4-visualize-icfg-and-pag)
