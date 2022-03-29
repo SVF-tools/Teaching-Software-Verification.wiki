@@ -30,8 +30,8 @@ Alternatively, install CMake according to the [CMake website](https://cmake.org/
 
 We will do everything in this directory.
 ```
-$ mkdir software-verification
-$ cd software-verification
+$ mkdir svf-teaching
+$ cd svf-teaching
 ```
 
 ## 3 - Build SVF, LLVM and Z3
