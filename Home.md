@@ -9,4 +9,4 @@
 |5| [Control-Flow Reachability](https://github.com/SVF-tools/Teaching-Software-Verification/blob/slides/6.control.pdf)| | [Assignment-2]()|
 |6| [Code Verification](https://github.com/SVF-tools/Teaching-Software-Verification/blob/slides/7.code-verification.pdf) and [Predicate Logic](https://github.com/SVF-tools/Teaching-Software-Verification/blob/slides/8.predicate.pdf) | [Z3 Constraints]()||
 |7| [Software Verification Using Z3 Theorem Prover](https://github.com/SVF-tools/Teaching-Software-Verification/blob/slides/9.z3.pdf)||[Assignment-3]()|
-|8| [Assertion-based Verification Using Static Symbolic Execution](https://github.com/SVF-tools/Teaching-Software-Verification/blob/slides/10.sse.pdf)| [SVF Z3 APIs]() || |[Assignment-4]()|
+|8| [Assertion-based Verification Using Static Symbolic Execution](https://github.com/SVF-tools/Teaching-Software-Verification/blob/slides/10.sse.pdf)| [SVF Z3 APIs]() |[Assignment-4]()|
