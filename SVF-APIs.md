@@ -47,6 +47,7 @@
 |SVF::SVFVar::isConstantData | check whether it is a constant data, i.e., "0", "1.001", "str"|
 |SVF::SVFVar::getValueName | return name of the LLVM value, i.e., "%a", "@main"|
 
+
 ## [SVFStmt (PAGEdges)](https://github.com/SVF-tools/SVF/blob/master/include/MemoryModel/SVFStatements.h#L41)
 |Members|Meanings|
 |------|------------------------------------------|
@@ -60,8 +61,10 @@
 |SVF::MultiOpndStmt:: getOpVar(u32_t pos) | return an operands at position $pos |
 |SVF::MultiOpndStmt:: getOpVarID(u32_t pos) | return an operands's ID at position $pos |
 
+
 ## [Z3Mgr (Z3 Manager)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Z3Manager/Z3Mgr.h)
 |Members|Meanings|
+|------|------------------------------------------|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
 |SVF:: Z3Mgr::storeValue(const z3::expr loc, const z3::expr value) | store expr(value) to expr(loc), which is used for store instructions 
 |SVF:: Z3Mgr::loadValue(const z3::expr loc) | retrieve the expression from expr(loc)|
