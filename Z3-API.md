@@ -16,6 +16,17 @@
 ## [Z3ExampleMgr](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
 |Members|Meanings|
 |------|------------------------------------------|
+|SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression based on the ID of an SVFVar|
+|SVF::Z3ExampleMgr::getZ3Expr(std::string exprName)|return the Z3 expression based on the variable's name|
+| getMemObjAddress(std::string exprName) | |
+| getGepObjAddress(z3::expr pointer, u32_t offset)| |
+| addToSolver(z3::expr e)| |
+| resetSolver()| |
+|printExprValues()||
+
+
+
+
 
 
 ## [Z3SSEMgr (Assign-4)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Z3Manager/Z3Mgr.h)
