@@ -1,5 +1,4 @@
-# We describe `Z3Mgr` and its subclasses `Z3ExampleMgr` and `Z3SSEMgr` for implementing Assignment-3 and Assignment-4.
-
+## We describe `Z3Mgr` and its subclasses `Z3ExampleMgr` and `Z3SSEMgr` for implementing Assignment-3 and Assignment-4.
 
 
 ## [Z3Mgr (Z3 Manager)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Z3Manager/Z3Mgr.h)
