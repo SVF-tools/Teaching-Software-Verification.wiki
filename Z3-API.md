@@ -18,14 +18,11 @@
 |------|------------------------------------------|
 |SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression based on the ID of an SVFVar|
 |SVF::Z3ExampleMgr::getZ3Expr(std::string exprName)|return the Z3 expression based on the variable's name|
-| getMemObjAddress(std::string exprName) | |
-| getGepObjAddress(z3::expr pointer, u32_t offset)| |
-| addToSolver(z3::expr e)| |
-| resetSolver()| |
-|printExprValues()||
-
-
-
+| getMemObjAddress(std::string exprName) | return the address expr of a ObjVar based on the variable's name |
+| getGepObjAddress(z3::expr pointer, u32_t offset)|return the offset (u32_t) given a pointer type expression|
+| addToSolver(z3::expr e)| add the expression to solver|
+| resetSolver()|clean all constraints and reset the solver |
+|printExprValues()|print the current point|
 
 
 
