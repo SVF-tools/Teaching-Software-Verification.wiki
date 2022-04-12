@@ -12,6 +12,10 @@
 |SVF:: Z3Mgr::getEvalExpr(z3::expr e) | return int value from an expression if it is a numeral, otherwise return an approximate value|
 |SVF:: Z3Mgr::getSolver | return the Z3's solver|
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
+
+## [Z3SSEMgr]()
+|Members|Meanings|
+|------|------------------------------------------|
 |SVF:: Z3SSEMgr:: createExprForValVar(const ValVar* val) | declare the expr type for each top-level pointers|
 |SVF:: Z3SSEMgr:: createExprForObjVar(const ObjVar* obj)| initialize the expr value for each objects (address-taken variables and constants)|
 |SVF:: Z3SSEMgr::getMemObjAddress(u32_t idx) |return the address expr of a ObjVar | 
