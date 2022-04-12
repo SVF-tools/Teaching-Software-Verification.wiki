@@ -18,8 +18,8 @@
 |------|------------------------------------------|
 |SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression given a constant integer value (e.g., `getZ3Expr(5)` returns the expression `5` |
 |SVF::Z3ExampleMgr::getZ3Expr(std::string exprName)|return the Z3 expression based on a variable's name|
-| getMemObjAddress(std::string exprName) | return virtual memory address based on an object's name |
-| getGepObjAddress(z3::expr pointer, u32_t offset)| return virtual memory address of a field given a base pointer and offset |
+| getMemObjAddress(std::string exprName) | return the virtual memory address based on an object's name |
+| getGepObjAddress(z3::expr pointer, u32_t offset)| return the virtual memory address of a field given a base pointer and offset |
 | addToSolver(z3::expr e)| add an Z3 expression into the solver |
 | resetSolver()| reset added expressions and clean all declared values |
 |printExprValues()|print the values of all Z3 expressions|
