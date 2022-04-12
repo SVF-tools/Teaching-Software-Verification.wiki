@@ -13,6 +13,11 @@
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
 
+## [Z3ExampleMgr]()
+|Members|Meanings|
+|------|------------------------------------------|
+
+
 ## [Z3SSEMgr (Assign-4)]()
 |Members|Meanings|
 |------|------------------------------------------|
