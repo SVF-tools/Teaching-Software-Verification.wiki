@@ -18,11 +18,11 @@
 |------|------------------------------------------|
 |SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression given an integer|
 |SVF::Z3ExampleMgr::getZ3Expr(std::string exprName)|return the Z3 expression based on a variable's name|
-| getMemObjAddress(std::string exprName) | return virtual memory address based on an object's name |
-| getGepObjAddress(z3::expr pointer, u32_t offset)| return virtual memory address of a field given a base pointer and offset |
-| addToSolver(z3::expr e)| add an Z3 expression into the solver |
-| resetSolver()| reset added expressions and clean all declared values |
-|printExprValues()|print the values of all Z3 expressions|
+|SVF::Z3ExampleMgr::getMemObjAddress(std::string exprName) | return virtual memory address based on an object's name |
+|SVF::Z3ExampleMgr::getGepObjAddress(z3::expr pointer, u32_t offset)| return virtual memory address of a field given a base pointer and offset |
+|SVF::Z3ExampleMgr::addToSolver(z3::expr e)| add an Z3 expression into the solver |
+|SVF::Z3ExampleMgr::resetSolver()| reset added expressions and clean all declared values |
+|SVF::Z3ExampleMgr::printExprValues()|print the values of all Z3 expressions|
 
 
 
