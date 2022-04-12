@@ -4,11 +4,11 @@
 ## [Z3Mgr (Z3 Manager)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Z3Manager/Z3Mgr.h)
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF:: Z3Mgr::storeValue(const z3::expr loc, const z3::expr value) | store expr(value) to expr(loc), which is used for store instructions 
-|SVF:: Z3Mgr::loadValue(const z3::expr loc) | retrieve the expression from expr(loc)|
-|SVF:: Z3Mgr::getZ3Expr(u32_t idx)| return Z3 expression based on SVFVar ID|
-|SVF:: Z3Mgr::updateZ3Expr(u32_t idx, z3::expr target)| update expression when assignments|
-|SVF:: Z3Mgr::getEvalExpr(z3::expr e) | return int value from an expression if it is a numeral, otherwise return an approximate value|
+|SVF:: Z3Mgr::storeValue(const z3::expr loc, const z3::expr value) | store `value` to the location `loc` of `loc2ValMap`, which is an Z3's array type for handling memory operations 
+|SVF:: Z3Mgr::loadValue(const z3::expr loc) | retrieve the value from location `loc` of `loc2ValMap`|
+|SVF:: Z3Mgr::getZ3Expr(u32_t idx)| return the Z3 expression based on the ID of an SVFVar|
+|SVF:: Z3Mgr::updateZ3Expr(u32_t idx, z3::expr target)| update expression for an SVFVar given its ID|
+|SVF:: Z3Mgr::getEvalExpr(z3::expr e) | return evaluated value of an expression if the expression has a solution (model), otherwise assertion unsat|
 |SVF:: Z3Mgr::getSolver | return the Z3's solver|
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
