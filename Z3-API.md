@@ -1,0 +1,1 @@
+We describe `Z3Mgr` and its subclasses `Z3ExampleMgr` and `Z3SSEMgr` for implementing Assignment-3 and Assignment-4.
