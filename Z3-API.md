@@ -13,7 +13,7 @@
 |SVF:: Z3Mgr::getSolver | return the Z3's solver|
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
 
-## [Z3SSEMgr]()
+## [Z3SSEMgr (Assign-4)]()
 |Members|Meanings|
 |------|------------------------------------------|
 |SVF:: Z3SSEMgr:: createExprForValVar(const ValVar* val) | declare the expr type for each top-level pointers|
