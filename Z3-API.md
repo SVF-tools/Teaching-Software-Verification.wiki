@@ -13,12 +13,12 @@
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
 
-## [Z3ExampleMgr]()
+## [Z3ExampleMgr](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
 |Members|Meanings|
 |------|------------------------------------------|
 
 
-## [Z3SSEMgr (Assign-4)]()
+## [Z3SSEMgr (Assign-4)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Z3Manager/Z3Mgr.h)
 |Members|Meanings|
 |------|------------------------------------------|
 |SVF:: Z3SSEMgr:: createExprForValVar(const ValVar* val) | declare the expr type for each top-level pointers|
