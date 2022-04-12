@@ -16,13 +16,13 @@
 ## [Z3ExampleMgr (Assign-3)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression based on the ID of an SVFVar|
-|SVF::Z3ExampleMgr::getZ3Expr(std::string exprName)|return the Z3 expression based on the variable's name|
-| getMemObjAddress(std::string exprName) | return the address expr of a ObjVar based on the variable's name |
-| getGepObjAddress(z3::expr pointer, u32_t offset)|return the offset (u32_t) given a pointer type expression|
-| addToSolver(z3::expr e)| add the expression to solver|
-| resetSolver()|clean all constraints and reset the solver |
-|printExprValues()|print the current point|
+|SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression given an integer|
+|SVF::Z3ExampleMgr::getZ3Expr(std::string exprName)|return the Z3 expression based on a variable's name|
+| getMemObjAddress(std::string exprName) | return virtual memory address based on an object's name |
+| getGepObjAddress(z3::expr pointer, u32_t offset)| return virtual memory address of a field given a base pointer and offset |
+| addToSolver(z3::expr e)| add an Z3 expression into the solver |
+| resetSolver()| reset added expressions and clean all declared values |
+|printExprValues()|print the values of all Z3 expressions|
 
 
 
