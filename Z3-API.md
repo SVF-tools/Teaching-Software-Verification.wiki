@@ -13,7 +13,7 @@
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
 
-## [Z3ExampleMgr](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
+## [Z3ExampleMgr (Assign-3)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
 |Members|Meanings|
 |------|------------------------------------------|
 |SVF::Z3ExampleMgr::getZ3Expr(u32_t val)| return the Z3 expression based on the ID of an SVFVar|
