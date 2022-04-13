@@ -12,6 +12,8 @@
 |SVF:: Z3Mgr::getSolver | return the Z3's solver|
 |SVF:: Z3Mgr::getCtx | return the Z3's context|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
+|solver.push() | creates a new scope by saving the current stack size.|
+|solver.pop() | pop removes any expressions performed between current pop and the matching push.|
 
 ## [Z3ExampleMgr (Assign-3)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
 |Members|Meanings|
