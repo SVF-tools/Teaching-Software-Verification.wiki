@@ -17,7 +17,7 @@ If `git pull` fails due to the conflict with your local changes, type `git stash
 Make sure to [switch your program to `assign-3`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
 
 ## 2. Assignment 3 task
-1. Implement `Z3ExampleMgr::test1()` to `Z3ExampleMgr::test7()` methods of class `Z3ExampleMgr` in [`Assignment-3.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-3/Assignment-3.cpp#L92-L369)
+1. Implement methods from `Z3ExampleMgr::test1()` to `Z3ExampleMgr::test7()` in class `Z3ExampleMgr` in [`Assignment-3.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-3/Assignment-3.cpp#L92-L369)
 2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-3/Test3.cpp). 
 3. Submit `Assignment-3.cpp` to canvas.  Your implementation will be evaluated against our 7 internal tests. You will get the full marks if your code can pass them all. We have provided `Z3ExampleMgr::test0()` in `Test3.cpp` as an example to help get started. 
 
