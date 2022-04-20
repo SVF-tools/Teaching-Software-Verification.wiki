@@ -1,19 +1,19 @@
-#### We describe APIs of `Z3Mgr` and its subclasses `Z3ExampleMgr` (used in Assignment-3) and `Z3SSEMgr` (used in Assignment-4).
+#### We describe the API of `Z3Mgr` and its subclasses `Z3ExampleMgr` (used in Assignment-3) and `Z3SSEMgr` (used in Assignment-4).
 
 
 ## [Z3Mgr (Z3 Manager)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Z3Manager/Z3Mgr.h)
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF:: Z3Mgr::storeValue(const z3::expr loc, const z3::expr value) | store `value` to the location `loc` of `loc2ValMap`, which is an Z3's array type for handling memory operations 
-|SVF:: Z3Mgr::loadValue(const z3::expr loc) | retrieve the value from location `loc` of `loc2ValMap`|
+|SVF:: Z3Mgr::storeValue(const z3::expr loc, const z3::expr value) | store `value` to the location `loc` in `loc2ValMap` (which is a Z3 array for handling memory operations)
+|SVF:: Z3Mgr::loadValue(const z3::expr loc) | retrieve the value at location `loc` in `loc2ValMap`|
 |SVF:: Z3Mgr::getZ3Expr(u32_t idx)| return the Z3 expression based on the ID of an SVFVar|
 |SVF:: Z3Mgr::updateZ3Expr(u32_t idx, z3::expr target)| update expression for an SVFVar given its ID|
-|SVF:: Z3Mgr::getEvalExpr(z3::expr e) | return evaluated value of an expression if the expression has a solution (model), otherwise assertion unsat|
-|SVF:: Z3Mgr::getSolver | return the Z3's solver|
-|SVF:: Z3Mgr::getCtx | return the Z3's context|
+|SVF:: Z3Mgr::getEvalExpr(z3::expr e) | return evaluated value of an expression if the expression has a solution (model); asserts unsat otherwise|
+|SVF:: Z3Mgr::getSolver | return the Z3 solver|
+|SVF:: Z3Mgr::getCtx | return the Z3 context|
 |SVF:: Z3Mgr::resetZ3ExprMap | reset added expressions and clean all declared values|
-|solver.push() | creates a new scope by saving the current stack size.|
-|solver.pop() | pop removes any expressions performed between current pop and the matching push.|
+|solver.push() | creates a new scope by saving the current stack |
+|solver.pop() | pop removes any expressions performed between it and the matching push|
 
 ## [Z3ExampleMgr (Assign-3)](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h)
 |Members|Meanings|
