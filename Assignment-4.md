@@ -26,7 +26,7 @@ If `git pull` fails due to the conflict with your local changes, type `git stash
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/GitPull.png|width=600px]]
 
-Make sure to [switch your program to `assign-4`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+Make sure to [switch your program to `assign-4`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/.vscode/launch.json#L8) and make a [testcase bc](https://github.com/SVF-tools/Teaching-Software-Verification/tree/main/Assignment-4/testcase/bc) as the [input argument](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/.vscode/launch.json#L9) before running your implementation.
 
 ## 2. Assignment 4 task
 1. Implement `SSE::handleCall`, `SSE::handleRet`, `SSE::handleBranch` and `SSE::handleNonBranch`  methods of class [`SSE`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-4/Assignment-4.cpp), which is a subclass of [`ICFGTraversal'](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.h). The required implementation parts are indicated with **TODO comments** and you only need to fill up the code template if a method is partially implemented.
