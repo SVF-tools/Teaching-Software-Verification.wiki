@@ -36,5 +36,6 @@
 |SVF:: Z3SSEMgr::getMemObjAddress(u32_t idx) |return the address expr of a ObjVar | 
 |SVF:: Z3SSEMgr::getGepObjAddress(z3::expr pointer, u32_t offset)| return the field address given a pointer pointing to a struct object and an offset| 
 |SVF:: Z3SSEMgr::getGepOffset(const GepStmt* gep) |return the offset (`u32_t`) given a GepStmt | 
-|SVF:: Z3SSEMgr:: printExprValues | dump the values of all expressions added to the solver| 
+|SVF:: Z3SSEMgr:: printExprValues | dump the values of all expressions added to the solver|
+|SVFIR::getValueNode(SVF::Value*)| get the VarID given an SVF Value*| 
 
