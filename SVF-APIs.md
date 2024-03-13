@@ -29,7 +29,7 @@
 |SVF::ICFGEdge::isCallCFGEdge| return true if it is a call edge|
 |SVF::ICFGEdge::isRetCFGEdge | return true if it is a return edge|
 |SVF::ICFGEdge::getSrcNode| return the edge's source node|
-|SVF::ICFGEdge::getSrcNode| return the edge's destination node|
+|SVF::ICFGEdge::getDstNode| return the edge's destination node|
 |SVF::CallCFGEdge::getCallSite| return its corresponding llvm call instruction|
 |SVF::CallCFGEdge:: getCallPEs | get parameter edges from this CallCFGEdge (return a vector<CallPE>)|
 |SVF::RetCFGEdge::getCallSite| return its corresponding llvm call instruction|
