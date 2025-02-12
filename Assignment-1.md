@@ -7,7 +7,7 @@ $tree Assignment-1
 ├── CMakeLists.txt
 ```
 
-## * You need to update the docker image with the steps in this [page](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Update-to-the-latest-Docker-Image).
+
 ## 1. Assignment 1 coding task
 
 - Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-1/Assignment-1.cpp). 
