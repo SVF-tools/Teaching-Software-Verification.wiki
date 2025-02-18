@@ -24,15 +24,23 @@
 ### 1.2 Pull the pre-built image in Docker hub
 #### Step1: Enter the command in cmd or terminal (shortcut to open a terminal: Ctrl+`):    
 
+Please check your machine's architecture and run one of the following commands to pull the image from Docker Hub:
+
+for x86_64: (x86 Windows Docker, Mac Intel, Linux x86_64)
 `docker pull svftools/teaching-software-verification:latest`
+
+for arm64: (Mac M1, Linux arm64)
+`docker pull svftools/teaching-software-verification:latest-arm64`
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/dockerPull.png|width=400px]]
 
 #### Step2: Create and run a container of the image: 
 
-- Mac & Linux: `docker run -itd svftools/teaching-software-verification:latest /bin/bash`
+According to your machine's architecture, run one of the following commands to create and run a container of the image:
 
-- Windows: `docker run -itd svftools/teaching-software-verification:latest `
+- x86_64: `docker run -itd svftools/teaching-software-verification:latest /bin/bash`
+
+- Arm64: `docker run -itd svftools/teaching-software-verification:latest-arm64 /bin/bash`
 
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/buildContainer.png|width=400px]]
@@ -69,4 +77,3 @@ Right click the container item and select 'Attach to Visual Studio Code'
 ## 2.1 Switching programs
 
 When working on different assignments, change the `"program"` field in [`launch.json`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/.vscode/launch.json) (line 8). Values can be `assign-1` for Assignment 1, `assign-2` for Assignment 2, `assign-3` for Assignment 3, `assign-4` for Assignment 4, `hello` for the hello world program, and `codegraph` for the code graph project.
-
