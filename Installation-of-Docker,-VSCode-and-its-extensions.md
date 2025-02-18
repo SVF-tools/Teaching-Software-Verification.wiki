@@ -26,10 +26,10 @@
 
 Please check your machine's architecture and run one of the following commands to pull the image from Docker Hub:
 
-for x86_64: (x86 Windows Docker, Mac Intel, Linux x86_64)
+- for x86_64: (x86 Windows Docker, Mac Intel, Linux x86_64)
 `docker pull svftools/teaching-software-verification:latest`
 
-for arm64: (Mac M1, Linux arm64)
+- for arm64: (Mac M1, Linux arm64)
 `docker pull svftools/teaching-software-verification:latest-arm64`
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/dockerPull.png|width=400px]]
