@@ -63,7 +63,7 @@ Right click the container item and select 'Attach to Visual Studio Code'
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=400px]]
 
 ----
-# 2. Run and debug your program
+# 2. Run and debug your program (C++)
 - VSCode's built-in debugger helps your editing, compilation and debugging.
 - SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
 - Select `(gdb) Launch C++`
@@ -78,3 +78,24 @@ Right click the container item and select 'Attach to Visual Studio Code'
 ## 2.1 Switching programs
 
 When working on different assignments, change the `"program"` field in [`launch.json`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/.vscode/launch.json) (line 8). Values can be `assign-1` for Assignment 1, `assign-2` for Assignment 2, `assign-3` for Assignment 3, `assign-4` for Assignment 4, `hello` for the hello world program, and `codegraph` for the code graph project.
+
+----
+# 3. Run and debug your program (Python)
+- Select `Launch Python Script`
+- Check the `launch.json` file in the `.vscode` folder to see the configurations. 
+```
+        {
+            "name": "Launch Python Script",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/python/Assignment-1/Assignment-1.py",  # Script Path
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}", # working directory
+            "args": [] # arguments
+        }
+```
+
+## 3.1 Switching programs
+
+When working on different assignments, change the `"program"` field in `launch.json` and check the `python` folder to
+see the script. Values can be `${workspaceFolder}/python/Assignment-1/Assignment-1.py` for Assignment 1, or other scripts in the `python` folder.
