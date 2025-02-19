@@ -56,7 +56,7 @@ You need to scroll down to the configurations of `Launch Python Script` and set 
 
 #### Step 3: During your debugging, you can also watch the value of a variable you are interested in. 
 
-**Python Debugging is similar to C++, just switch to `Launch Python Script`.
+**Python Debugging is similar to C++, just switch to `Launch Python Script`.**
 -------
 
 #### More information about C++
