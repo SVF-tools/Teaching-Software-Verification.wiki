@@ -62,6 +62,12 @@ Right click the container item and select 'Attach to Visual Studio Code'
 #### - Search for `C/C++ ` and select Docker extension authored by Microsoft.
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=400px]]
 
+-----
+### 1.5 Install/Enable Python extension in container
+#### - To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
+#### - Search for `Python` and select Docker extension authored by Microsoft.
+
+
 ----
 # 2. Run and debug your program (C++)
 - VSCode's built-in debugger helps your editing, compilation and debugging.
