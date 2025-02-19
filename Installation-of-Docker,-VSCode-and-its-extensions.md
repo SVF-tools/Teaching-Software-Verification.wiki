@@ -16,7 +16,7 @@
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png|width=400px]]
 
 - Extension(2): Dev Containers extension
-  - Search for `dev container` to filter results and select extension authored by Microsoft.
+  - Search for `dev containers` to filter results and select extension authored by Microsoft.
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/a4ffbf8d-a030-4c8d-9efa-3d617dfd25e1" />
 
 ----
