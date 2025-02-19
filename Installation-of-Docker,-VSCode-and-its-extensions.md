@@ -70,9 +70,9 @@ Right click the container item and select 'Attach to Visual Studio Code'
 - Take a look at [this page](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Troubleshooting-for-VSCode-configuration) which contains several troubleshooting when configuring VSCode debugging environment.
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
-![1](https://github.com/user-attachments/assets/f3af7134-2a57-4a3d-b28d-ae2a80200c42)
+<img src="https://github.com/user-attachments/assets/f3af7134-2a57-4a3d-b28d-ae2a80200c42" alt="description" width="400"/>
 
-![2](https://github.com/user-attachments/assets/2f16cd79-90d7-494c-aff3-fbe887d99199)
+<img src="https://github.com/user-attachments/assets/2f16cd79-90d7-494c-aff3-fbe887d99199" alt="description" width="400"/>
 
 
 ## 2.1 Switching programs
