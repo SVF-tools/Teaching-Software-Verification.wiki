@@ -67,6 +67,9 @@ Right click the container item and select 'Attach to Visual Studio Code'
 #### - To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
 #### - Search for `Python` and select Docker extension authored by Microsoft.
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/3d099c99-8419-478f-a41d-78ee39565104" />
+
+
 
 ----
 # 2. Run and debug your program (C++)
