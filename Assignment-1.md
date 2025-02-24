@@ -6,6 +6,12 @@ $tree Assignment-1
 ├── Test1.cpp
 ├── CMakeLists.txt
 ```
+```
+$tree python
+├── Assignment-1
+   |-- Assignment-1.py
+```
+
 
 
 ## 1. Assignment 1 coding task
