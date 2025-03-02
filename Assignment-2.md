@@ -8,19 +8,35 @@ $tree Assignment-2
 └── testcase
     ├── bc
     │   ├── test1.ll
-    │   └── test2.ll
+    │   ├── test2.ll
+    │   └── test3.ll
     ├── dot
     │   ├── icfg_test1.dot
-    │   └── icfg_test2.dot
+    │   ├── icfg_test2.dot
+    │   └── icfg_test3.dot
     └── src
         ├── test1.c
-        └── test2.c
+        ├── test2.c
+        └── test3.c
 ```
 
 ```
 $tree python
 ├── Assignment-2
    |-- Assignment-2.py
+   └── testcase
+       ├── bc
+       │   ├── test1.ll
+       │   ├── test2.ll
+       │   └── test3.ll
+       ├── dot
+       │   ├── icfg_test1.dot
+       │   ├── icfg_test2.dot
+       │   └── icfg_test3.dot
+       └── src
+           ├── test1.c
+           ├── test2.c
+           └── test3.c
 ```
 
 For C++ users, make sure to [switch your program to `assign-2`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
