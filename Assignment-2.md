@@ -17,16 +17,32 @@ $tree Assignment-2
         └── test2.c
 ```
 
-Make sure to [switch your program to `assign-2`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+```
+$tree python
+├── Assignment-2
+   |-- Assignment-2.py
+```
+
+For C++ users, make sure to [switch your program to `assign-2`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+
+For Python users, you can [switch your program to `python/Assignment-2/Assignment-2.py`] before coding.
 
 ## 1. Assignment 2 task
-1. Implement `dfs`, `printICFGPath` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.cpp)
-2. Pass the test without any assertion by [`Test2.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Test2.cpp). 
-3. Submit `Assignment-2.cpp` to canvas.  Your implementation will be evaluated against our 10 internal tests. You will get full marks if your code can pass them all. Unfortunately, our internal tests are publicly unavailable. Here, we only provided limited test cases in `Test2.cpp`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+1. For C++ users, Implement `dfs`, `printICFGPath` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Assignment-2.cpp)
+
+For Python users, implement `dfs` and `print_path` methods in [`python/Assignment-2/Assignment-2.py`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/python/Assignment-2/Assignment-2.py)
+
+2. For C++ users, pass the test without any assertion by [`Test2.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-2/Test2.cpp). 
+
+For Python users, pass the test without any assertion by [`Assignment-2.py`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/python/Assignment-2/Assignment-2.py).
+
+3. Submit `Assignment-2.cpp` or `Assignment-2.py` to canvas.  Your implementation will be evaluated against our 10 internal tests. You will get full marks if your code can pass them all. Unfortunately, our internal tests are publicly unavailable. Here, we only provided limited test cases in `Test2.cpp` or `Assignment-2.py`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation. **Only one of `Assignment-2.cpp` or `Assignment-2.py` is required.**
 
 
-#### *You will be working on `Assignment-2.cpp` only and there is **NO** need to modify other files under the Assignment-2 folder
+#### *You will be working on `Assignment-2.cpp` or `Assignment-2.py` only and there is **NO** need to modify other files under the Assignment-2 folder
 SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/SVF-APIs).
+
+Python API: [SVF Python API](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/SVF-Python-APIs)
 
 ## 2. Debug and visualize ICFG
 Visualize ICFG by following [here](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/SVFIR#4-visualize-icfg-and-pag)
