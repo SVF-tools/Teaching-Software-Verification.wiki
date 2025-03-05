@@ -16,6 +16,8 @@ SVFIR/
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Verification/images/GitPull.png|width=600px]]
 
+#### Sometimes tutors may request pull the latest docker images, just follow the document [Installation-of-Docker](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
+
 ## 2. LLVM IR Generation
 #### * Use `control + ~` to call out command line
 #### Option 1: Generate LLVM IR of `example.c` via the following command line 
