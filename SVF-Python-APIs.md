@@ -45,6 +45,8 @@ Then, you can use the following APIs to access the members of the classes in the
 | [`ICFGEdge.as_intra_cfg_edge()`](#) | Downcast to IntraCFGEdge |
 | [`ICFGEdge.as_call_cfg_edge()`](#) | Downcast to CallCFGEdge |
 | [`ICFGEdge.as_ret_cfg_edge()`](#) | Downcast to RetCFGEdge |
+| [`CallCFGEdge.get_call_site()`](#) | Get CallNode of CallCFGEdge |
+| [`RetCFGEdge.get_call_site()`](#) | Get CallNode that matches the RetCFGNode of  RetCFGEdge |
 
 
 ## SVFVar
