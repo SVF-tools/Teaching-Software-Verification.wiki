@@ -17,7 +17,7 @@ $tree python
 Make sure to [switch your program to `assign-3`](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding. For python user, you can set `"program": "${workspaceFolder}/python/Assignment-3/Assignment-3.py"` in `launch.json`.
 
 ## 1. Assignment 3 task
-1. Implement methods from `Z3ExampleMgr::test1()` to `Z3ExampleMgr::test7()` in class `Z3ExampleMgr` in [`Assignment-3.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-3/Assignment-3.cpp#L92-L369).
+1. Implement methods from `Z3Examples::test1()` to `Z3Examples::test10()` in class `Z3Examples` in [`Assignment-3.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-3/Assignment-3.cpp#L92-L369).
 Or for Python user, impelment methods from `Z3Mgr.test1()` to `Z3Mgr.test10()` in [`Assignment-3.py`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/python/Assignment-3/Assignment-3.py#L173-L523)
 
 2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/Teaching-Software-Verification/blob/main/Assignment-3/Test3.cpp). For Python user, pass the tests in the `__main__` function.
